@@ -32,12 +32,14 @@
 - Auto Message
 - Unlock Auto Battle
 - Auto Talk
+- Auto Destruct
 
 ## Teleport
 
 - Teleport (Monster, Chest & Puzzle, Quest, Space Anchor)
 - Custom Teleport
 - Auto Teleport Chest
+- Marker Teleport
 
 ## Event
 
@@ -51,6 +53,7 @@
 
 - ESP
 - FOV Changer
+- Skin Changer
 - Profile Changer (UID, EXP, NAME, & LVL TRAILBLAZER)
 - FPS Indicator
 - Free Camera
@@ -78,9 +81,6 @@
 - NPC Spawner
 - Skip Dialog
 - Auto Quest
-- Marker Teleport
-- Auto Destruct
-- Skin Changer
 - Instant Kill
 
 ## Testing / Next Update
